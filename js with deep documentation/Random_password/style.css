@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #00203a, #003d73);
+  color: white;
+}
+
+.container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.h1 {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.h2 {
+  color: greenyellow;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.input-wrapper {
+  position: relative;
+  width: 320px;
+}
+
+.input {
+  width: 100%;
+  padding: 15px 45px 15px 15px; /* right padding for icon */
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.input::placeholder {
+  color: #ccc;
+}
+
+.copy-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.copy-icon:hover {
+  transform: translateY(-50%) scale(1.1);
+}
+.button{
+  background-color: #003d73;
+  color: white;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  font-size: larger;
+  border: 1px solid white;
+}

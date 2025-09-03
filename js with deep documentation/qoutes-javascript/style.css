@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive&display=swap");
+
+* {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: aqua;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 10px;
+  border-radius: 10px;
+
+}
+
+.box {
+  background-color: white;
+  padding: 40px;
+  margin: 20px;
+  width: 50%;
+  height: 50vh;
+  text-align: center;
+  position: relative; 
+  border-radius: 10px;
+  /* buttons ko box ke andar fix karne ke liye */
+}
+
+.twitterbutton {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid rgb(0, 0, 0);
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.twitterbutton:hover {
+  background-color: #ddd;
+}
+
+.newqoute {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid rgb(0, 0, 0);
+  background-color: rgb(33, 52, 192);
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newqoute:hover {
+  background-color: rgb(20, 35, 150);
+}
+
+.buttons {
+  position: absolute;
+  bottom: 10px; /* px unit add kiya */
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  border-radius: 50%;
+}
+.qouteauthor {
+
+  display: flex;
+  justify-content: end;
+}

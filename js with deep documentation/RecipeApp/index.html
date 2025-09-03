@@ -1,0 +1,53 @@
+<!DOCTYPE HTML5>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src * 'unsafe-inline' 'unsafe-eval' data: blob:;"
+    />
+
+    <script
+      src="https://kit.fontawesome.com/e48fa0d984.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <title>Recipe App _ using javascript(website)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h1 id="recipe">Recipe App</h1>
+        <form action="submit">
+          <input
+            type="text "
+            placeholder="enter Your Recipe "
+            class="searchbox"
+          />
+          <button type="submit" class="seachbutton">Search</button>
+        </form>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <div class="recipecontainer">
+          <h2>search your favorite recipe</h2>
+        </div>
+        <div class="detail">
+          <button
+            type="button"
+            onclick="recipeCloseButton()"
+            class="recipeclosebutton"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+          <div class="detailcontent"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

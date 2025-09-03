@@ -1,0 +1,46 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  background-color: rgba(30, 210, 117, 0.814);
+}
+.container {
+  position: absolute;
+  left: 35%;
+  top: 35%;
+  right: 20%;
+  background-color: aliceblue;
+  width: 500px;
+  padding: 20px;
+  border-radius: 10px;
+}
+.container input {
+  padding: 5px;
+  margin: 5px;
+  font-size: 25px;
+}
+.container button {
+  background-color: rgb(87, 40, 255);
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid white;
+}
+.image {
+  text-align: center;
+  position: relative;
+  left: 90px;
+}
+.inputbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+h1 {
+  position: relative;
+  left: 35px;
+}

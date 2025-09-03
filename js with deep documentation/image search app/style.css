@@ -1,0 +1,168 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+body {
+  background-color: aliceblue;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-block: 40px;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  width: 100%;
+  max-width: 900px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+header h1 {
+  color: #444;
+  text-transform: capitalize;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+/* ---------- SEARCH BOX ---------- */
+header form .searchcontainer {
+  margin-top: 20px;
+  position: relative;
+}
+
+header form .searchcontainer input {
+  width: 100%;
+  padding: 14px 50px 14px 24px;
+  border-radius: 50px;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  background: #f3f3f3;
+  transition: all 0.3s ease;
+}
+
+header form .searchcontainer input:focus {
+  background: #fff;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.searchcontainer .material-symbols-outlined {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #777;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* ---------- IMAGE GALLERY ---------- */
+.images-container {
+  margin-block: 50px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+
+.images-container img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.images-container img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------- IMAGE OVERLAY ---------- */
+.images-container .imagesdiv {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.images-container .overlayover {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 0;
+  transition: height 0.3s ease;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* text hidden by default */
+.overlayover h3 {
+  color: white;
+  text-align: center;
+  padding: 0 10px;
+  font-size: 1.2rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.loadMorebutton {
+  border: none;
+  background-color: lightseagreen;
+  color: white;
+  font-size: 18px;
+  font-weight: 700px;
+  padding: 10px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+main section{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0 50px 0;
+
+}
+/* hover effect: overlay height full & text visible */
+.images-container .imagesdiv:hover .overlayover {
+  height: 100%;
+}
+
+.images-container .imagesdiv:hover .overlayover h3 {
+  opacity: 1;
+}
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+@media screen and (max-width: 920px) {
+  header {
+    width: 90%;
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .images-container img {
+    height: 200px;
+  }
+
+  .overlayover h3 {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,98 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  font-family: sans-serif, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;
+}
+body {
+  background-color: hsl(240, 66%, 23%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px;
+}
+.app {
+  width: 50%;
+  height: 500px;
+  background-color: white;
+  border-radius: 10px;
+  padding: 30px;
+  display: block;
+  align-items: center;
+  color: hsl(240, 66%, 23%);
+}
+.heading h2 {
+  font-size: 30px;
+
+  border-bottom: 3px solid navy;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+  text-decoration-thickness: 3px;
+}
+.btn {
+  display: block;
+  width: 100%;
+  height: 40px;
+  text-align: center;
+  margin-top: 20px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  border: 1px solid white;
+  border-color: blue;
+  font-size: 20px;
+}
+.list button {
+  display: block;
+  width: 100%;
+  height: 40px;
+
+  text-align: center;
+  margin-top: 20px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  border: 1px solid white;
+  border-color: blue;
+  font-size: 20px;
+}
+.btn:hover {
+  background-color: black;
+  color: wheat;
+}
+.btn:active {
+  background-color: green;
+  color: white;
+}
+.next button {
+  display: block;
+  width: 50%;
+  height: 50px;
+  text-align: center;
+  margin-top: 20px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  border: 1px solid white;
+  border-color: blue;
+  font-size: 20px;
+}
+.next {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+.next button {
+  background-color: #141461;
+  color: white;
+  font-size: 30px;
+}
+.correct {
+  background-color: rgb(8, 255, 99);
+  color: white;
+}
+.wrong {
+  background-color: red;
+  color: white;
+}
